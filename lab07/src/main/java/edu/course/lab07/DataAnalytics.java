@@ -46,4 +46,5 @@ public class DataAnalytics {
             .flatMap(team -> team.tasks().stream())
             .collect(Collectors.toCollection(ArrayList::new));
     }
+
 }
